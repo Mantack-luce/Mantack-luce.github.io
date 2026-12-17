@@ -99,6 +99,7 @@
   .eyebrow::before{content:"";width:26px;height:3px;background:var(--brand);border-radius:2px;flex-shrink:0}
   .h-sec{font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;letter-spacing:-.035em;line-height:1.18;color:var(--ink);text-wrap:balance}
   .lead{color:var(--muted);font-size:1.06rem;max-width:52ch;margin-top:14px;text-wrap:pretty}
+  .lead--wide{max-width:none} /* PC에서 한 줄로 보이도록 폭 제한 해제 */
 
   /* ---------- HERO ---------- */
   .hero{
@@ -171,7 +172,7 @@
   .feat-tile__ico{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);
     display:grid;place-items:center;color:var(--brand-deep);margin-bottom:12px}
   .feat-tile b{display:block;font-size:1.05rem;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
-  .feat-tile span{display:block;font-size:.85rem;color:var(--muted);margin-top:3px}
+  .feat-tile>span:not(.feat-tile__ico){display:block;font-size:.85rem;color:var(--muted);margin-top:3px}
 
   /* ---------- HIGHLIGHT CARDS ---------- */
   .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
@@ -714,7 +715,7 @@
               <span>골절 · 상처 · 스포츠 손상</span>
             </div>
             <div class="feat-tile">
-              <span class="feat-tile__ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M14 4l6 6M17 7l-9.5 9.5L4 20l.5-3.5L14 7l3 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 8l3 3M8 10l2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+              <span class="feat-tile__ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><g transform="rotate(45 12 12)" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 0h5M12 0v4.8M7 4.8h10"/><path d="M8.5 4.8v10a2 2 0 0 0 2 2h3a2 2 0 0 0 2-2v-10"/><path d="M12 16.8v7.7"/><path d="M12.6 8.8h2.9M12.6 12.3h2.9"/></g></svg></span>
               <b>주사 치료</b>
               <span>프롤로 · PRP · DNA · 영양수액</span>
             </div>
@@ -786,7 +787,7 @@
   <div class="wrap section">
     <span class="eyebrow">의료진 소개</span>
     <h2 class="h-sec">정형외과·재활의학과 전문의가 함께 진료합니다</h2>
-    <p class="lead">두 과가 협진하기 때문에 진단과 치료, 재활을 한 병원에서 받으실 수 있습니다.</p>
+    <p class="lead lead--wide">두 과가 협진하기 때문에 진단과 치료, 재활을 한 병원에서 받으실 수 있습니다.</p>
 
     <div class="doc-grid">
       <article class="doc">
@@ -840,7 +841,7 @@
   <div class="wrap section">
     <span class="eyebrow">진료 안내</span>
     <h2 class="h-sec">방금 다친 곳도 <span style="display:inline-block">오래 아팠던 곳도 치료합니다</span></h2>
-    <p class="lead">정형외과와 재활의학과 진료를 함께 제공하며, 정확한 진단부터 통증 치료·재활까지 이어갑니다.</p>
+    <p class="lead lead--wide">정형외과와 재활의학과 진료를 함께 제공하며, 정확한 진단부터 통증 치료·재활까지 이어갑니다.</p>
 
     <!-- 진료 항목 -->
     <div class="svc-dept">
@@ -1035,7 +1036,7 @@
   <div class="wrap section">
     <span class="eyebrow">치료 장비</span>
     <h2 class="h-sec">부러진 뼈와 <span style="display:inline-block">아픈 힘줄의 회복을 돕습니다</span></h2>
-    <p class="lead">증상과 회복 단계에 맞는 치료를 위해 갖춘 장비를 소개합니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+    <p class="lead lead--wide">증상과 회복 단계에 맞는 치료를 위해 갖춘 장비를 소개합니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
 
     <div class="eq-grid">
       <figure class="eq-card">
@@ -1225,7 +1226,7 @@
   <div class="wrap section">
     <span class="eyebrow">영상으로 보는 치료</span>
     <h2 class="h-sec">눈으로 보면 더 쉽게 이해됩니다</h2>
-    <p class="lead">손가락이 걸리거나 딸깍거리는 증상, 어떤 치료를 받게 되는지 영상으로 확인해 보세요. 카드를 누르면 바로 재생됩니다.</p>
+    <p class="lead lead--wide">손가락이 걸리거나 딸깍거리는 증상, 어떤 치료를 받게 되는지 영상으로 확인해 보세요. 카드를 누르면 바로 재생됩니다.</p>
 
     <div class="vid-grid" id="vidGrid">
       <button class="vid" data-video-id="4XhQsPFDfsY" data-title="방아쇠수지 증후군 설명">
